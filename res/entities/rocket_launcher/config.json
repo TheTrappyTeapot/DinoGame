@@ -1,0 +1,34 @@
+{
+
+    "speed": 2,
+    "jump_power": 5,
+    "health": 0,
+    "colision_area_config": {
+        "x":0,
+        "y":2,
+        "width":16,
+        "height":12
+    },
+    "image_config": {
+        "character_set": "/entities/red_mushroom/character_sheet.png",
+        "frame_width": 16,
+        "frame_height": 16,
+        "animations": [
+            {
+                "name":"bobbing",
+                "frames":[
+                    {
+                        "duration": 30,
+                        "csX":0,
+                        "csY":0
+                    },
+                    {
+                        "duration": 30,
+                        "csX":1,
+                        "csY":0
+                    }
+                ]
+            }
+        ]
+    }
+}

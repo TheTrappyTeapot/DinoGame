@@ -1,0 +1,149 @@
+{
+
+        "speed": 2,
+	    "jump_power": 5,
+        "health": 0,
+	    "colision_area_config": {
+		    "x":2,
+		    "y":5,
+            "width":12,
+            "height":10
+        },
+        "image_config": {
+            "character_set": "/entities/goomba/character_sheet.png",
+            "frame_width": 16,
+            "frame_height": 16,
+            "animations": [
+                {
+                    "name":"woddle_left",
+                    "frames":[
+						{
+						    "duration": 5,
+						    "csX":0,
+						    "csY":0
+						},
+						{
+						    "duration": 5,
+						    "csX":1,
+						    "csY":0
+						},
+						{
+						    "duration": 5,
+						    "csX":2,
+						    "csY":0
+						},
+						{
+						    "duration": 5,
+						    "csX":3,
+						    "csY":0
+						},
+						{
+						    "duration": 5,
+						    "csX":4,
+						    "csY":0
+						},
+						{
+						    "duration": 5,
+						    "csX":5,
+						    "csY":0
+						},
+						{
+						    "duration": 5,
+						    "csX":6,
+						    "csY":0
+						},
+						{
+						    "duration": 5,
+						    "csX":7,
+						    "csY":0
+						},
+						{
+						    "duration": 5,
+						    "csX":8,
+						    "csY":0
+						},
+						{
+						    "duration": 5,
+						    "csX":9,
+						    "csY":0
+						},
+						{
+						    "duration": 5,
+						    "csX":10,
+						    "csY":0
+						}
+                    ]
+                },
+				{
+					"name":"woddle_right",
+					"frames":[
+						{
+							"duration": 5,
+							"csX":10,
+							"csY":1
+						},
+						{
+							"duration": 5,
+							"csX":9,
+							"csY":1
+						},
+						{
+							"duration": 5,
+							"csX":8,
+							"csY":1
+						},
+						{
+							"duration": 5,
+							"csX":7,
+							"csY":1
+						},
+						{
+							"duration": 5,
+							"csX":6,
+							"csY":1
+						},
+						{
+							"duration": 5,
+							"csX":5,
+							"csY":1
+						},
+						{
+							"duration": 5,
+							"csX":4,
+							"csY":1
+						},
+						{
+							"duration": 5,
+							"csX":3,
+							"csY":1
+						},
+						{
+							"duration": 5,
+							"csX":2,
+							"csY":1
+						},
+						{
+							"duration": 5,
+							"csX":1,
+							"csY":1
+						},
+						{
+							"duration": 5,
+							"csX":0,
+							"csY":1
+						}
+					]
+				}, 
+				{
+					"name":"inactive",
+					"frames":[
+						{
+							"duration": 0,
+							"csX":0,
+							"csY":2
+						}
+					]
+				}
+            ]
+        }
+}

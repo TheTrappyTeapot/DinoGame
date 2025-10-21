@@ -1,0 +1,51 @@
+{
+	"width":37,
+	"height": 13,
+	"animation_data":{
+	    "character_set":"/userinterface/item_selector/tabs/blocks_tab/button_image_set.png",
+	    "frame_width": 37,
+	    "frame_height": 13,
+	    "animations": [
+	        {
+	            "name":"inactive",
+	            "frames":[
+	                {
+	                    "duration":"0",
+	                    "csX":3,
+	                    "csY":0
+	                }
+	            ]
+	        },
+	        {
+	            "name":"hovered",
+	            "frames":[
+	                {
+	                    "duration":"0",
+	                    "csX":2,
+	                    "csY":0
+	                }
+	            ]
+	        },
+	        {
+	            "name":"pressed",
+	            "frames":[
+	                {
+	                    "duration":"0",
+	                    "csX":1,
+	                    "csY":0
+	                }
+	            ]
+	        },
+	        {
+	            "name":"active",
+	            "frames":[
+	                {
+	                    "duration":"0",
+	                    "csX":0,
+	                    "csY":0
+	                }
+	            ]
+	        }
+	    ]
+	}
+}

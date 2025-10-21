@@ -1,0 +1,121 @@
+{
+    "name": "player",
+    "entity_config":{
+        "speed": 5,
+	    "jump_power": 11.5,
+        "health": 10,
+	    "colision_area_config": {
+		    "x":3,
+		    "y":5,
+            "width":12,
+            "height":27
+        },
+        "image_config": {
+            "character_set": "/characters/dino/character_sheet.png",
+            "frame_width": 16,
+            "frame_height": 32,
+            "animations": [
+                {
+                    "name": "move_right",
+                    "frames": [
+                        {
+                            "duration": 7,
+                            "csX": 4,
+                            "csY": 0
+                        },
+                        {
+                            "duration": 7,
+                            "csX": 5,
+                            "csY": 0
+                        },
+                        {
+                            "duration": 7,
+                            "csX": 6,
+                            "csY": 0
+                        },
+                        {
+                            "duration": 7,
+                            "csX": 7,
+                            "csY": 0
+                        }
+                    ]
+                },
+                {
+                    "name": "move_left",
+                    "frames": [
+                        {
+                            "duration": 7,
+                            "csX": 7,
+                            "csY": 1
+                        },
+                        {
+                            "duration": 7,
+                            "csX": 6,
+                            "csY": 1
+                        },
+                        {
+                            "duration": 7,
+                            "csX": 5,
+                            "csY": 1
+                        },
+                        {
+                            "duration": 7,
+                            "csX": 4,
+                            "csY": 1
+                        }
+                    ]
+                },
+                {
+                    "name": "idle_right",
+                    "frames": [
+                        {
+                            "duration": 25,
+                            "csX": 4,
+                            "csY": 2
+                        },
+                        {
+                            "duration": 25,
+                            "csX": 5,
+                            "csY": 2
+                        }
+                    ]
+                },
+                {
+                    "name": "idle_left",
+                    "frames": [
+                        {
+                            "duration": 25,
+                            "csX": 6,
+                            "csY": 2
+                        },
+                        {
+                            "duration": 25,
+                            "csX": 7,
+                            "csY": 2
+                        }
+                    ]
+                },
+                {
+                    "name":"jump_right",
+                    "frames":[
+                        {
+                            "duration":0,
+                            "csX":8,
+                            "csY":0
+                        }
+                    ]
+                },
+                {
+                    "name":"jump_left",
+                    "frames":[
+                        {
+                            "duration":0,
+                            "csX":9,
+                            "csY":0
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

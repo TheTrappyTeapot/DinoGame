@@ -1,0 +1,10 @@
+{
+    "data":[
+        {
+            "name":"stone",
+            "image_set":"/tiles/tile_set.png",
+            "ISX":0,
+            "ISY":3
+        }
+    ]
+}
